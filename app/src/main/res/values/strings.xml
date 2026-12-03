@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Xeq</string>
+    <string name="notif_channel">Xeq equalizer</string>
+    <string name="notif_text">Equalizer active on the global audio output</string>
+</resources>
