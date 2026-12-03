@@ -6,6 +6,13 @@ EQ 10 bandes + pre-gain + bass-boost + loudness + balance, qui reste actif en t�
 fond et s'applique à l'audio **des autres applications**, avec presets custom et
 associations preset → type de sortie (haut-parleur, enceinte Bluetooth par nom).
 
+## Capture
+
+![Interface de Xeq sur Android 15](docs/screenshot.png)
+
+La carte Status (état actif / bypassé, sortie courante), les presets, et la courbe 10 bandes avec
+la ligne orange = courbe réellement appliquée sur les bandes de l'appareil.
+
 ## Comment ça marche (sans root)
 
 L'app n'enregistre pas l'audio et ne fait pas de proxy : elle installe un effet
