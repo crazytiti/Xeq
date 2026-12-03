@@ -1,5 +1,7 @@
 # Xeq — égaliseur graphique global pour Android (Android 15)
 
+Nb : repositorie entierrement vibe codé opencode+qwen 3.8
+
 EQ 10 bandes + pre-gain + bass-boost + loudness + balance, qui reste actif en tâche de
 fond et s'applique à l'audio **des autres applications**, avec presets custom et
 associations preset → type de sortie (haut-parleur, enceinte Bluetooth par nom).
